@@ -1,0 +1,60 @@
+{
+  "name": "@skyviewdb/core",
+  "version": "0.1.0",
+  "description": "Turn JSON into a relational PostgreSQL schema, load it, evolve it, and query it back as JSON.",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SkyViewDB/SkyViewDB-core.git"
+  },
+  "homepage": "https://github.com/SkyViewDB/SkyViewDB-core#readme",
+  "bugs": "https://github.com/SkyViewDB/SkyViewDB-core/issues",
+  "keywords": [
+    "json",
+    "sql",
+    "postgres",
+    "postgresql",
+    "schema",
+    "schema-inference",
+    "migrations",
+    "ai",
+    "llm",
+    "text-to-sql"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "example": "tsx examples/quickstart.ts",
+    "prepare": "npm run build"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.0",
+    "@types/node": "^22.20.7",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.0",
+    "vitest": "^5.1.2"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
